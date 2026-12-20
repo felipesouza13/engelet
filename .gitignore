@@ -18,3 +18,8 @@ rag-tool/backend/busca_config.json
 # Sistema
 .DS_Store
 Thumbs.db
+
+# segredos (adicionado na sincronização de 20/12/2026)
+.env
+.env.*
+!.env.example
